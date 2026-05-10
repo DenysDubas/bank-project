@@ -1,0 +1,40 @@
+# Laravel
+/backend/.env
+/backend/.env.backup
+/backend/.phpunit.result.cache
+/backend/vendor/
+/backend/public/hot
+/backend/public/storage
+/backend/storage/*.key
+/backend/storage/logs/*
+!/backend/storage/logs/.gitkeep
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitkeep
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitkeep
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitkeep
+/backend/bootstrap/cache/*
+!/backend/bootstrap/cache/.gitignore
+/backend/database/database.sqlite
+/backend/database/database.sqlite-journal
+/backend/.fleet
+/backend/.idea
+/backend/.vscode
+
+# Frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/*.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
